@@ -1,0 +1,6 @@
+@GuardianHug_HostAddress = http://localhost:5005
+
+GET {{GuardianHug_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
